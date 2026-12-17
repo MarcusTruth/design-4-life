@@ -178,6 +178,7 @@
   .log .ok { color: var(--amber); }
   .retail { display: flex; align-items: center; justify-content: space-between; gap: 12px; border: 1px solid var(--line); padding: 16px 18px; background: var(--ink); transition: border-color .2s; }
   .retail:hover { border-color: var(--amber); }
+  @media (min-width: 640px) { .retail-grid > .retail:last-of-type { grid-column: 1 / -1; } }
   .retail:hover .arrow { transform: translateX(4px); color: var(--amber); }
   .arrow { transition: transform .2s; }
   .day { display: flex; align-items: flex-start; gap: 12px; padding: 12px 0; border-top: 1px solid var(--line); cursor: pointer; }
@@ -534,6 +535,7 @@
             <p class="display text-[28px] md:text-[34px] mt-2">Design 4 L.I.F.E.</p>
             <p class="text-mute mt-1 text-[16px]">14 chapters · 7 parts · 7 principles · 7 daily practices</p>
             <div class="mt-4 flex flex-wrap gap-2 mono text-[11px]">
+              <span class="border border-line px-2 py-1 text-mute">Paperback</span>
               <span class="border border-line px-2 py-1 text-mute">Hardcover</span>
               <span class="border border-line px-2 py-1 text-mute">Kindle</span>
               <span class="border border-amber px-2 py-1 text-amber">Free: 7×7 field card</span>
@@ -564,7 +566,12 @@
         </div>
 
         <p class="label mt-8 mb-3">Order the book · available now</p>
-        <div class="grid sm:grid-cols-2 gap-3">
+        <div class="grid sm:grid-cols-2 gap-3 retail-grid">
+          <!-- EDIT: Amazon paperback listing -->
+          <a class="retail" href="https://www.amazon.com/dp/B0HVB5WF4G" target="_blank" rel="noopener">
+            <span><span class="ui font-bold text-[17px] block">Paperback</span><span class="mono text-[11px] text-mute">Amazon · ships now</span></span>
+            <span class="arrow" aria-hidden="true">→</span>
+          </a>
           <!-- EDIT: Amazon hardcover listing -->
           <a class="retail" href="https://www.amazon.com/dp/B0HN2PRZ6H" target="_blank" rel="noopener">
             <span><span class="ui font-bold text-[17px] block">Hardcover</span><span class="mono text-[11px] text-mute">Amazon · ships now</span></span>
